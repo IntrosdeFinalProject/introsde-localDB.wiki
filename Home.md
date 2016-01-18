@@ -11,6 +11,6 @@ https://enigmatic-lowlands-7922.herokuapp.com/ws/people?wsdl
 ### Available SOAP services:
 
 * updateGoal() - updating the goals
-* getGoals() - reading all existing goals
+* getGoalsList() - reading all existing goals
 * readPerson() - reading person's details (including current health profile details)
-* createNewMeasure () - updating measure of health profile 
+* updatePersonHealthMeasureHistory () - updating measure of health profile 
